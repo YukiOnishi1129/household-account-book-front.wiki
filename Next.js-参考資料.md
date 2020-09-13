@@ -12,6 +12,10 @@
 - [Next.jsにstyled-componentsを導入する](https://code-log.hatenablog.com/entry/2020/01/26/200134)
   - styled-componentsの構築に_document.jsを使用する
 
+## _error.jsについて
+- [Next.js公式　Custom Error Page](https://nextjs.org/docs/advanced-features/custom-error-page)
+- [Next.jsでNot FoundページやISEページをカスタマイズする](https://blog.shibayu36.org/entry/2020/01/08/193000)
+
 # 応用
 ## 認証ルーティング
 - [How to Implement Authentication in Next.JS to Protect your Routes]( https://www.mikealche.com/software-development/how-to-implement-authentication-in-next-js-without-third-party-libraries)
