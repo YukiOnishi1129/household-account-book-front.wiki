@@ -19,3 +19,7 @@
 # 応用
 ## 認証ルーティング
 - [How to Implement Authentication in Next.JS to Protect your Routes]( https://www.mikealche.com/software-development/how-to-implement-authentication-in-next-js-without-third-party-libraries)
+
+# 課題解決
+## 絶対パス化した後にJestで落ちる問題
+- https://github.com/vercel/next.js/discussions/12726
