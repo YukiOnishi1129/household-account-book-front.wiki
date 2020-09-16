@@ -27,3 +27,5 @@
 - https://github.com/vercel/next.js/discussions/12726
 ## VSCodeに絶対パスの自動補完を実施する方法
 - https://qiita.com/task-k/items/6286a2d9437cf6e182f0#6-vscode%E3%81%AEsettingsjson%E3%81%AB%E8%BF%BD%E8%A8%98
+## VSCodeでimportエラーするときの対処法
+- https://qiita.com/ichironagata/items/58855c5108f2cbcd18b7
